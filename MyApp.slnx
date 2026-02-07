@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Aplication/Aplication.csproj" Id="50184624-c3c6-4667-8512-66c888a7150c" />
+  <Project Path="Domain/Domain.csproj" />
+</Solution>
