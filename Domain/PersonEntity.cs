@@ -53,7 +53,7 @@ namespace Domain
         }
         private void ValidateFirstName(string firstName)
         {
-            if (!string.IsNullOrEmpty(firstName))
+            if (string.IsNullOrEmpty(firstName))
                 throw new ArgumentException("El nombre no puede estar vacio", nameof(firstName));
             if (firstName.Trim().Length < 2)
                 throw new ArgumentException("El nombre debe tener al menos 2 caracteres ",nameof(firstName));
@@ -62,7 +62,7 @@ namespace Domain
         }
         private void ValidateLastName(string lastName)
         {
-            if (!string.IsNullOrEmpty(lastName))
+            if (string.IsNullOrEmpty(lastName))
                 throw new ArgumentException("El apellido no puede estar vacio", nameof(lastName));
             if (lastName.Trim().Length < 2)
                 throw new ArgumentException("El apellido debe tener al menos 2 caracteres ", nameof(lastName));
@@ -71,7 +71,7 @@ namespace Domain
         }
         private void ValidateEmail(string email)
         {
-            if(!string.IsNullOrEmpty(email))
+            if(string.IsNullOrEmpty(email))
                 throw new ArgumentException("",nameof(email));
             if(email.Trim().Length > 100)
                 throw new ArgumentException("",nameof(email));
@@ -79,14 +79,14 @@ namespace Domain
             if (!Regex.IsMatch(email, emailPattern))
                 throw new ArgumentException("",nameof(email));
         }
-        private void ValidatePhoneNumber(string poneNumber)
+        private void ValidatePhoneNumber(string phoneNumber)
         {
-            if (string.IsNullOrEmpty(poneNumber))
-                throw new ArgumentException(nameof(poneNumber));
-            if (poneNumber.Trim().Length < 7 )
-                throw new ArgumentException(nameof(poneNumber));
-            if(poneNumber.Trim().Length > 15)
-                throw new ArgumentException(nameof(poneNumber));
+            if (string.IsNullOrEmpty(phoneNumber))
+                throw new ArgumentException(nameof(phoneNumber));
+            if (phoneNumber.Trim().Length < 7 )
+                throw new ArgumentException(nameof(phoneNumber));
+            if(phoneNumber.Trim().Length > 15)
+                throw new ArgumentException(nameof(phoneNumber));
         }
 
     }

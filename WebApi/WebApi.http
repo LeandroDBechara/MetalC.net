@@ -1,0 +1,37 @@
+@WebApi_HostAddress = http://localhost:5202
+
+GET {{WebApi_HostAddress}}/api/persons/00000000-0000-0000-0000-000000000000
+Accept: application/json
+
+###
+POST {{WebApi_HostAddress}}/api/persons
+Content-Type: application/json
+
+{
+  "code":"ABC1234",
+  "firstName":"Juan",
+  "lastName":"Perez",
+  "email":"juan.perez@example.com",
+  "phoneNumber":"1234567890"
+}
+
+###
+GET {{WebApi_HostAddress}}/api/persons/
+Accept: application/json
+
+###
+PUT {{WebApi_HostAddress}}/api/persons/00000000-0000-0000-0000-000000000000
+Content-Type: application/json
+{
+  "id":"00000000-0000-0000-0000-000000000000",
+  "firstName":"Juan",
+  "lastName":"Perez",
+  "email":"JuanPerez@example.com",
+  "phoneNumber":"0987654321"
+}
+
+###
+DELETE {{WebApi_HostAddress}}/api/persons/00000000-0000-0000-0000-000000000000
+
+###
+GET {{WebApi_HostAddress}}/api/persons/00000000-0000-0000-0000-000000000000

@@ -6,10 +6,10 @@ using System.Text;
 
 namespace Aplication.UseCases.Persons
 {
-    public class GetAlIPersonsUseCase
+    public class GetAllPersonsUseCase
     {
         private readonly IRepository<PersonEntity, Guid> _repository;
-        public GetAlIPersonsUseCase(IRepository<PersonEntity, Guid> repository)
+        public GetAllPersonsUseCase(IRepository<PersonEntity, Guid> repository)
         {
             _repository = repository;
         }

@@ -7,7 +7,7 @@ using Domain.Abstractions;
 
 namespace Aplication.UseCases.Persons
 {
-    internal class UpdatePersonUseCase
+    public class UpdatePersonUseCase
     {
         private readonly IRepository<PersonEntity, Guid> _repository;
         public UpdatePersonUseCase(IRepository<PersonEntity, Guid> repository)
